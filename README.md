@@ -1,4 +1,4 @@
-# 🎓 Student Management MCP Server
+# 🎓 Student Management MCP Server [![M8ven Score](https://m8ven.ai/badge/mcp/shruti627-student-mcp-server-zqu8ex?v=3a8cdad29640db8c75c2116c0eaadc5d)](https://m8ven.ai/mcp/shruti627-student-mcp-server-zqu8ex?s=readme)
 
 A Python-based **Model Context Protocol (MCP) Server** that lets AI
 assistants interact with student records through natural language.
@@ -8,6 +8,7 @@ project demonstrates how an AI application can connect to an external
 database through a standard tool-based interface.
 
 ------------------------------------------------------------------------
+
 
 ## ✨ Features
 
